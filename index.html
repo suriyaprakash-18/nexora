@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Nexora</title>
+
+    <link
+        rel="stylesheet"
+        href="styles.css"
+    >
+    <link
+        rel="icon"
+        type="image/png"
+        href="mock interview logo.png"
+    >
+
+</head>
+
+
+<body>
+
+
+<header>
+
+    <div class="brand">
+        <img src="mock interview logo.png" > <p>Nexora</p>
+    </div>
+
+    <span
+        class="status"
+        id="status"
+    >
+        ● Ready
+    </span>
+
+</header>
+
+
+
+<main>
+
+
+    <!-- ================= HERO ================= -->
+
+    <section
+        class="hero"
+        id="hero"
+    >
+
+        <div class="hero-icon">
+            🤖
+        </div>
+
+        <h1>
+            AI Mock Interview
+        </h1>
+
+        <p>
+            Practice technical and HR interviews,
+            improve your answers and build confidence.
+        </p>
+
+        <button
+            id="startBtn"
+        >
+            Start Interview
+        </button>
+
+    </section>
+
+
+
+    <!-- ================= INTERVIEW ================= -->
+
+    <section
+        class="card"
+        id="interviewCard"
+        hidden
+    >
+
+        <div class="top-row">
+
+            <div
+                class="progress"
+                id="questionNo"
+            >
+                Question 1 / 10
+            </div>
+
+            <div
+                class="category"
+                id="category"
+            >
+                Technical
+            </div>
+
+        </div>
+
+
+        <!-- Progress bar -->
+
+        <div class="progress-container">
+
+            <div
+                class="progress-bar"
+                id="progressBar"
+            ></div>
+
+        </div>
+
+
+        <!-- Question -->
+
+        <h2 id="question">
+            Loading question...
+        </h2>
+
+
+        <div class="question-label">
+            Your Answer
+        </div>
+
+
+        <textarea
+            id="answer"
+            placeholder="Type your answer here..."
+        ></textarea>
+
+
+        <!-- Buttons -->
+
+        <div class="actions">
+
+            <button
+                id="submitBtn"
+            >
+                Submit Answer
+            </button>
+
+            <button
+                class="secondary"
+                id="resetBtn"
+            >
+                Reset
+            </button>
+
+        </div>
+
+
+        <!-- Feedback -->
+
+        <div
+            id="feedback"
+            class="feedback"
+            hidden
+        ></div>
+
+
+    </section>
+
+
+
+    <!-- ================= FINAL RESULT ================= -->
+
+    <section
+        class="card final-card"
+        id="finalCard"
+        hidden
+    >
+
+        <div class="success-icon">
+            🎉
+        </div>
+
+        <h2>
+            Interview Completed!
+        </h2>
+
+        <p class="final-message">
+            Great job! Here is your interview performance.
+        </p>
+
+
+        <div class="final-score">
+
+            <span>
+                Final Score
+            </span>
+
+            <strong id="finalScore">
+                0/100
+            </strong>
+
+        </div>
+
+
+        <div class="result-grid">
+
+            <div class="result-box">
+
+                <strong id="correctCount">
+                    0
+                </strong>
+
+                <span>
+                    Correct
+                </span>
+
+            </div>
+
+
+            <div class="result-box">
+
+                <strong id="partialCount">
+                    0
+                </strong>
+
+                <span>
+                    Partial
+                </span>
+
+            </div>
+
+
+            <div class="result-box">
+
+                <strong id="wrongCount">
+                    0
+                </strong>
+
+                <span>
+                    Wrong
+                </span>
+
+            </div>
+
+        </div>
+
+
+        <div class="performance">
+
+            Performance:
+            <strong id="performance">
+                -
+            </strong>
+
+        </div>
+
+
+        <button
+            id="restartBtn"
+        >
+            Start New Interview
+        </button>
+
+
+    </section>
+
+
+</main>
+
+
+
+<script src="app.js"></script>
+
+
+</body>
+
+</html>

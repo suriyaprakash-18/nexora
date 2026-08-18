@@ -1,0 +1,666 @@
+/* =========================================================
+   AI MOCK INTERVIEW
+   ROBOT + INTERVIEWER BACKGROUND THEME
+   ========================================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+
+    font-family:
+        Arial,
+        "Segoe UI",
+        sans-serif;
+
+    color: #ffffff;
+
+    /* =====================================================
+       YOUR IMAGE
+       Image is directly inside frontend folder
+       ===================================================== */
+
+    background-image:
+        linear-gradient(
+            rgba(0, 15, 35, 0.28),
+            rgba(0, 20, 50, 0.42)
+        ),
+        url("ChatGPT\ Image\ Aug\ 16\,\ 2026\,\ 11_36_50\ PM.png");
+
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    overflow-x: hidden;
+}
+
+
+/* =========================================================
+   DARK BLUE OVERLAY
+   ========================================================= */
+
+body::before {
+    content: "";
+
+    position: fixed;
+
+    inset: 0;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(0, 17, 40, 0.30),
+            transparent 45%,
+            rgba(0, 25, 55, 0.20)
+        );
+
+    pointer-events: none;
+
+    z-index: -1;
+}
+
+
+/* =========================================================
+   HEADER
+   ========================================================= */
+
+header {
+    width: 100%;
+    height: 70px;
+
+    padding: 0 7%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    position: sticky;
+    top: 0;
+
+    z-index: 100;
+
+    background:
+        rgba(2, 12, 30, 0.82);
+
+    border-bottom:
+        1px solid rgba(70, 180, 255, 0.25);
+
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+
+    box-shadow:
+        0 5px 25px rgba(0, 0, 0, 0.25);
+}
+
+
+/* =========================================================
+   BRAND
+   ========================================================= */
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    font-size: 24px;
+    font-weight: 700;
+    color: #ffffff;
+    letter-spacing: 0.5px;
+}
+
+.brand img {
+    width: 42px;
+    height: 42px;
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+.brand span {
+    background: linear-gradient(135deg, #6c63ff, #00d4ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* =========================================================
+   STATUS
+   ========================================================= */
+
+.status {
+    padding: 8px 15px;
+
+    border-radius: 20px;
+
+    background:
+        rgba(0, 130, 255, 0.12);
+
+    border:
+        1px solid rgba(70, 190, 255, 0.35);
+
+    color: #9be5ff;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    box-shadow:
+        0 0 15px rgba(0, 150, 255, 0.12);
+}
+
+
+/* =========================================================
+   MAIN
+   ========================================================= */
+
+main {
+    width: 100%;
+
+    max-width: 950px;
+
+    margin: 55px auto;
+
+    padding: 0 20px;
+}
+
+
+/* =========================================================
+   HERO
+   ========================================================= */
+
+.hero {
+    padding: 55px 30px;
+
+    margin-bottom: 25px;
+
+    text-align: center;
+
+    background:
+        rgba(2, 22, 48, 0.55);
+
+    border:
+        1px solid rgba(80, 190, 255, 0.25);
+
+    border-radius: 24px;
+
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+
+    box-shadow:
+        0 25px 60px rgba(0, 0, 0, 0.30),
+
+        inset 0 1px 0
+        rgba(255, 255, 255, 0.08);
+}
+
+
+/* =========================================================
+   HERO TITLE
+   ========================================================= */
+
+.hero h1 {
+    margin: 0 0 15px;
+
+    color: #ffffff;
+
+    font-size:
+        clamp(34px, 5vw, 50px);
+
+    line-height: 1.1;
+
+    font-weight: 800;
+
+    letter-spacing: -1.5px;
+
+    text-shadow:
+        0 0 25px rgba(0, 170, 255, 0.35);
+}
+
+
+/* =========================================================
+   HERO DESCRIPTION
+   ========================================================= */
+
+.hero p {
+    max-width: 650px;
+
+    margin: 0 auto 30px;
+
+    color: #d0e7f7;
+
+    font-size: 17px;
+
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   BUTTON
+   ========================================================= */
+
+button {
+    border: none;
+
+    padding: 14px 24px;
+
+    border-radius: 10px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #006cff,
+            #00b8ff
+        );
+
+    color: #ffffff;
+
+    font-family: inherit;
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition:
+        all 0.25s ease;
+
+    box-shadow:
+        0 8px 25px
+        rgba(0, 140, 255, 0.35);
+}
+
+
+button:hover {
+    transform:
+        translateY(-3px);
+
+    background:
+        linear-gradient(
+            135deg,
+            #0080ff,
+            #00c5ff
+        );
+
+    box-shadow:
+        0 12px 35px
+        rgba(0, 180, 255, 0.50);
+}
+
+
+button:active {
+    transform:
+        translateY(0);
+}
+
+
+/* =========================================================
+   SECONDARY BUTTON
+   ========================================================= */
+
+button.secondary {
+    background:
+        rgba(5, 30, 60, 0.80);
+
+    color: #d9efff;
+
+    border:
+        1px solid rgba(90, 170, 230, 0.30);
+
+    box-shadow: none;
+}
+
+
+button.secondary:hover {
+    background:
+        rgba(10, 50, 90, 0.90);
+
+    border-color:
+        rgba(0, 180, 255, 0.55);
+
+    box-shadow:
+        0 0 20px
+        rgba(0, 150, 255, 0.15);
+}
+
+
+/* =========================================================
+   INTERVIEW CARD
+   ========================================================= */
+
+.card {
+    padding: 32px;
+
+    border-radius: 18px;
+
+    background:
+        rgba(2, 18, 42, 0.82);
+
+    border:
+        1px solid rgba(0, 150, 255, 0.45);
+
+    backdrop-filter:
+        blur(15px);
+
+    -webkit-backdrop-filter:
+        blur(15px);
+
+    box-shadow:
+        0 20px 60px
+        rgba(0, 0, 0, 0.40),
+
+        0 0 30px
+        rgba(0, 110, 255, 0.10),
+
+        inset 0 1px 0
+        rgba(255, 255, 255, 0.06);
+}
+
+
+/* =========================================================
+   PROGRESS
+   ========================================================= */
+
+.progress {
+    margin-bottom: 18px;
+
+    color: #9dc4df;
+
+    font-size: 14px;
+
+    font-weight: 600;
+}
+
+
+#questionNo {
+    display: inline-block;
+
+    padding: 7px 12px;
+
+    border-radius: 8px;
+
+    background:
+        rgba(0, 140, 255, 0.12);
+
+    border:
+        1px solid rgba(0, 160, 255, 0.25);
+
+    color: #72d5ff;
+}
+
+
+/* =========================================================
+   QUESTION
+   ========================================================= */
+
+#question {
+    margin: 0 0 22px;
+
+    color: #ffffff;
+
+    font-size: 27px;
+
+    line-height: 1.45;
+
+    font-weight: 700;
+
+    text-shadow:
+        0 0 15px rgba(0, 130, 255, 0.15);
+}
+
+
+/* =========================================================
+   TEXT AREA
+   ========================================================= */
+
+textarea {
+    width: 100%;
+
+    min-height: 180px;
+
+    resize: vertical;
+
+    margin: 15px 0 18px;
+
+    padding: 17px;
+
+    border-radius: 12px;
+
+    outline: none;
+
+    border:
+        1px solid rgba(80, 160, 220, 0.40);
+
+    background:
+        rgba(0, 10, 25, 0.78);
+
+    color: #ffffff;
+
+    font-family: inherit;
+
+    font-size: 15px;
+
+    line-height: 1.7;
+
+    transition:
+        all 0.25s ease;
+}
+
+
+textarea::placeholder {
+    color: #7897ad;
+}
+
+
+textarea:focus {
+    border-color:
+        #00b7ff;
+
+    background:
+        rgba(0, 15, 35, 0.90);
+
+    box-shadow:
+        0 0 0 3px
+        rgba(0, 170, 255, 0.10),
+
+        0 0 25px
+        rgba(0, 150, 255, 0.15);
+}
+
+
+/* =========================================================
+   ACTIONS
+   ========================================================= */
+
+.actions {
+    display: flex;
+
+    gap: 12px;
+}
+
+
+/* =========================================================
+   FEEDBACK
+   ========================================================= */
+
+.feedback {
+    margin-top: 22px;
+
+    padding: 20px;
+
+    border-radius: 12px;
+
+    background:
+        rgba(0, 75, 145, 0.18);
+
+    border:
+        1px solid rgba(0, 160, 255, 0.30);
+
+    color: #d8edff;
+
+    line-height: 1.7;
+
+    box-shadow:
+        inset 0 0 20px
+        rgba(0, 120, 255, 0.04);
+}
+
+
+/* =========================================================
+   SCORE
+   ========================================================= */
+
+.score {
+    display: block;
+
+    margin-bottom: 8px;
+
+    color: #4ed5ff;
+
+    font-size: 32px;
+
+    font-weight: 900;
+
+    text-shadow:
+        0 0 22px
+        rgba(0, 210, 255, 0.50);
+}
+
+
+/* =========================================================
+   CORRECT ANSWER
+   ========================================================= */
+
+.correct-answer {
+    margin-top: 16px;
+
+    padding: 17px;
+
+    border-radius: 11px;
+
+    background:
+        rgba(0, 130, 210, 0.10);
+
+    border:
+        1px solid rgba(0, 180, 255, 0.25);
+}
+
+
+.correct-answer h4 {
+    margin: 0 0 8px;
+
+    color: #62d9ff;
+}
+
+
+.correct-answer p {
+    margin: 0;
+
+    color: #cce9f8;
+
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   HIDDEN ELEMENT
+   ========================================================= */
+
+[hidden] {
+    display: none !important;
+}
+
+
+/* =========================================================
+   SCROLLBAR
+   ========================================================= */
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #020b18;
+}
+
+::-webkit-scrollbar-thumb {
+    background:
+        linear-gradient(
+            #006cff,
+            #00c8ff
+        );
+
+    border-radius: 20px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #00b8ff;
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 700px) {
+
+    header {
+        height: 64px;
+
+        padding: 0 18px;
+    }
+
+    .brand {
+        font-size: 17px;
+    }
+
+    .status {
+        font-size: 12px;
+
+        padding: 7px 10px;
+    }
+
+    main {
+        margin: 25px auto;
+
+        padding: 0 14px;
+    }
+
+    .hero {
+        padding: 40px 18px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .card {
+        padding: 22px;
+    }
+
+    #question {
+        font-size: 21px;
+    }
+
+    textarea {
+        min-height: 160px;
+    }
+
+    .actions {
+        flex-direction: column;
+    }
+
+    .actions button {
+        width: 100%;
+    }
+}
